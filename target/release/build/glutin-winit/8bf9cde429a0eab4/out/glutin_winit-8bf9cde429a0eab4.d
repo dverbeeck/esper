@@ -1,0 +1,9 @@
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/release/build/glutin-winit/8bf9cde429a0eab4/out/glutin_winit-8bf9cde429a0eab4.d: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/event_loop.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/window.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/release/build/glutin-winit/8bf9cde429a0eab4/out/libglutin_winit-8bf9cde429a0eab4.rlib: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/event_loop.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/window.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/release/build/glutin-winit/8bf9cde429a0eab4/out/libglutin_winit-8bf9cde429a0eab4.rmeta: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/event_loop.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/window.rs
+
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/lib.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/event_loop.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glutin-winit-0.5.0/src/window.rs:

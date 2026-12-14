@@ -1,0 +1,7 @@
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/foreign-types-macros/77cfd227ed594625/out/foreign_types_macros-77cfd227ed594625.d: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/foreign-types-macros/77cfd227ed594625/out/libforeign_types_macros-77cfd227ed594625.dylib: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs
+
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/lib.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/build.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-macros-0.2.4/src/parse.rs:

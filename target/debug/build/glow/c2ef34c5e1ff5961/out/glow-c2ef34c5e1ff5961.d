@@ -1,0 +1,8 @@
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/glow/c2ef34c5e1ff5961/out/glow-c2ef34c5e1ff5961.d: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/glow/c2ef34c5e1ff5961/out/libglow-c2ef34c5e1ff5961.rmeta: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs
+
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/lib.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/version.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/native.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/glow-0.14.2/src/gl46.rs:

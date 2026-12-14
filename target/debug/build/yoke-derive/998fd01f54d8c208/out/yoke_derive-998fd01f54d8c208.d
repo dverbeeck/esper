@@ -1,0 +1,7 @@
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/yoke-derive/998fd01f54d8c208/out/yoke_derive-998fd01f54d8c208.d: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lifetimes.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/visitor.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/yoke-derive/998fd01f54d8c208/out/libyoke_derive-998fd01f54d8c208.dylib: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lifetimes.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/visitor.rs
+
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lib.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/lifetimes.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yoke-derive-0.8.4/src/visitor.rs:

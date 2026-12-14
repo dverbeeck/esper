@@ -1,0 +1,7 @@
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/zstd-sys/045a463c544ddbe9/out/zstd_sys-045a463c544ddbe9.d: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zstd.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zdict.rs
+
+/Users/styroteqe/.gemini/tasks/c_b2623185e2692a38/workspace/esper/target/debug/build/zstd-sys/045a463c544ddbe9/out/libzstd_sys-045a463c544ddbe9.rmeta: /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/lib.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zstd.rs /Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zdict.rs
+
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/lib.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zstd.rs:
+/Users/styroteqe/.gemini/users/user1/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zstd-sys-2.2.0+zstd.1.6.0/src/bindings_zdict.rs:
